@@ -1,0 +1,16 @@
+<template>
+  <router-view />
+</template>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f4f7fc;
+}
+</style>
